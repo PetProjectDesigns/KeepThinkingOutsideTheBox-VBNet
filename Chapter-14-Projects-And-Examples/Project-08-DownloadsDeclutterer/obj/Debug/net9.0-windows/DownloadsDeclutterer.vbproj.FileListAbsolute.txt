@@ -1,0 +1,16 @@
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-08-DownloadsDeclutterer\bin\Debug\net9.0-windows\DownloadsDeclutterer.exe
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-08-DownloadsDeclutterer\bin\Debug\net9.0-windows\DownloadsDeclutterer.deps.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-08-DownloadsDeclutterer\bin\Debug\net9.0-windows\DownloadsDeclutterer.runtimeconfig.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-08-DownloadsDeclutterer\bin\Debug\net9.0-windows\DownloadsDeclutterer.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-08-DownloadsDeclutterer\bin\Debug\net9.0-windows\DownloadsDeclutterer.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-08-DownloadsDeclutterer\obj\Debug\net9.0-windows\DownloadsDeclutterer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-08-DownloadsDeclutterer\obj\Debug\net9.0-windows\DownloadsDeclutterer.AssemblyInfoInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-08-DownloadsDeclutterer\obj\Debug\net9.0-windows\DownloadsDeclutterer.AssemblyInfo.vb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-08-DownloadsDeclutterer\obj\Debug\net9.0-windows\DownloadsDeclutterer.vbproj.CoreCompileInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-08-DownloadsDeclutterer\obj\Debug\net9.0-windows\DownloadsDeclutterer.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-08-DownloadsDeclutterer\obj\Debug\net9.0-windows\refint\DownloadsDeclutterer.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-08-DownloadsDeclutterer\obj\Debug\net9.0-windows\DownloadsDeclutterer.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-08-DownloadsDeclutterer\obj\Debug\net9.0-windows\DownloadsDeclutterer.genruntimeconfig.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-08-DownloadsDeclutterer\obj\Debug\net9.0-windows\ref\DownloadsDeclutterer.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-08-DownloadsDeclutterer\bin\Debug\net9.0-windows\DownloadsDeclutterer.runtimeconfig.dev.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-08-DownloadsDeclutterer\obj\Debug\net9.0-windows\Download.D398CBF9.Up2Date

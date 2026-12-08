@@ -1,0 +1,16 @@
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-09-AdhdDashboard\bin\Debug\net9.0-windows\AdhdDashboard.exe
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-09-AdhdDashboard\bin\Debug\net9.0-windows\AdhdDashboard.deps.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-09-AdhdDashboard\bin\Debug\net9.0-windows\AdhdDashboard.runtimeconfig.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-09-AdhdDashboard\bin\Debug\net9.0-windows\AdhdDashboard.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-09-AdhdDashboard\bin\Debug\net9.0-windows\AdhdDashboard.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-09-AdhdDashboard\obj\Debug\net9.0-windows\AdhdDashboard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-09-AdhdDashboard\obj\Debug\net9.0-windows\AdhdDashboard.AssemblyInfoInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-09-AdhdDashboard\obj\Debug\net9.0-windows\AdhdDashboard.AssemblyInfo.vb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-09-AdhdDashboard\obj\Debug\net9.0-windows\AdhdDashboard.vbproj.CoreCompileInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-09-AdhdDashboard\obj\Debug\net9.0-windows\AdhdDashboard.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-09-AdhdDashboard\obj\Debug\net9.0-windows\refint\AdhdDashboard.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-09-AdhdDashboard\obj\Debug\net9.0-windows\AdhdDashboard.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-09-AdhdDashboard\obj\Debug\net9.0-windows\AdhdDashboard.genruntimeconfig.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-09-AdhdDashboard\obj\Debug\net9.0-windows\ref\AdhdDashboard.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-09-AdhdDashboard\bin\Debug\net9.0-windows\AdhdDashboard.runtimeconfig.dev.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-09-AdhdDashboard\obj\Debug\net9.0-windows\AdhdDash.1F30A285.Up2Date
