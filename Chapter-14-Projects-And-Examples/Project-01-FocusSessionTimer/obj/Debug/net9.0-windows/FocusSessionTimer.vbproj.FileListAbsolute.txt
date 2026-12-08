@@ -1,0 +1,16 @@
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-01-FocusSessionTimer\bin\Debug\net9.0-windows\FocusSessionTimer.exe
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-01-FocusSessionTimer\bin\Debug\net9.0-windows\FocusSessionTimer.deps.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-01-FocusSessionTimer\bin\Debug\net9.0-windows\FocusSessionTimer.runtimeconfig.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-01-FocusSessionTimer\bin\Debug\net9.0-windows\FocusSessionTimer.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-01-FocusSessionTimer\bin\Debug\net9.0-windows\FocusSessionTimer.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-01-FocusSessionTimer\obj\Debug\net9.0-windows\FocusSessionTimer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-01-FocusSessionTimer\obj\Debug\net9.0-windows\FocusSessionTimer.AssemblyInfoInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-01-FocusSessionTimer\obj\Debug\net9.0-windows\FocusSessionTimer.AssemblyInfo.vb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-01-FocusSessionTimer\obj\Debug\net9.0-windows\FocusSessionTimer.vbproj.CoreCompileInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-01-FocusSessionTimer\obj\Debug\net9.0-windows\FocusSessionTimer.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-01-FocusSessionTimer\obj\Debug\net9.0-windows\refint\FocusSessionTimer.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-01-FocusSessionTimer\obj\Debug\net9.0-windows\FocusSessionTimer.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-01-FocusSessionTimer\obj\Debug\net9.0-windows\FocusSessionTimer.genruntimeconfig.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-01-FocusSessionTimer\obj\Debug\net9.0-windows\ref\FocusSessionTimer.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-01-FocusSessionTimer\bin\Debug\net9.0-windows\FocusSessionTimer.runtimeconfig.dev.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-01-FocusSessionTimer\obj\Debug\net9.0-windows\FocusSes.55B06E7E.Up2Date
