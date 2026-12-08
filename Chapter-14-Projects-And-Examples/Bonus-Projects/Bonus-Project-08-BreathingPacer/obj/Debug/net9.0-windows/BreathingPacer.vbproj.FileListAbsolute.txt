@@ -1,0 +1,14 @@
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-08-BreathingPacer\bin\Debug\net9.0-windows\BreathingPacer.exe
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-08-BreathingPacer\bin\Debug\net9.0-windows\BreathingPacer.deps.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-08-BreathingPacer\bin\Debug\net9.0-windows\BreathingPacer.runtimeconfig.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-08-BreathingPacer\bin\Debug\net9.0-windows\BreathingPacer.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-08-BreathingPacer\bin\Debug\net9.0-windows\BreathingPacer.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-08-BreathingPacer\obj\Debug\net9.0-windows\BreathingPacer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-08-BreathingPacer\obj\Debug\net9.0-windows\BreathingPacer.AssemblyInfoInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-08-BreathingPacer\obj\Debug\net9.0-windows\BreathingPacer.AssemblyInfo.vb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-08-BreathingPacer\obj\Debug\net9.0-windows\BreathingPacer.vbproj.CoreCompileInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-08-BreathingPacer\obj\Debug\net9.0-windows\BreathingPacer.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-08-BreathingPacer\obj\Debug\net9.0-windows\refint\BreathingPacer.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-08-BreathingPacer\obj\Debug\net9.0-windows\BreathingPacer.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-08-BreathingPacer\obj\Debug\net9.0-windows\BreathingPacer.genruntimeconfig.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-08-BreathingPacer\obj\Debug\net9.0-windows\ref\BreathingPacer.dll

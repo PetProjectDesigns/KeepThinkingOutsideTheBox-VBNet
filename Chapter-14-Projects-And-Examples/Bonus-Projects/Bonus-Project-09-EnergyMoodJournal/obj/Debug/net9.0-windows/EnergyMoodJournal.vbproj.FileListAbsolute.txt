@@ -1,0 +1,14 @@
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-09-EnergyMoodJournal\bin\Debug\net9.0-windows\EnergyMoodJournal.exe
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-09-EnergyMoodJournal\bin\Debug\net9.0-windows\EnergyMoodJournal.deps.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-09-EnergyMoodJournal\bin\Debug\net9.0-windows\EnergyMoodJournal.runtimeconfig.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-09-EnergyMoodJournal\bin\Debug\net9.0-windows\EnergyMoodJournal.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-09-EnergyMoodJournal\bin\Debug\net9.0-windows\EnergyMoodJournal.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-09-EnergyMoodJournal\obj\Debug\net9.0-windows\EnergyMoodJournal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-09-EnergyMoodJournal\obj\Debug\net9.0-windows\EnergyMoodJournal.AssemblyInfoInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-09-EnergyMoodJournal\obj\Debug\net9.0-windows\EnergyMoodJournal.AssemblyInfo.vb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-09-EnergyMoodJournal\obj\Debug\net9.0-windows\EnergyMoodJournal.vbproj.CoreCompileInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-09-EnergyMoodJournal\obj\Debug\net9.0-windows\EnergyMoodJournal.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-09-EnergyMoodJournal\obj\Debug\net9.0-windows\refint\EnergyMoodJournal.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-09-EnergyMoodJournal\obj\Debug\net9.0-windows\EnergyMoodJournal.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-09-EnergyMoodJournal\obj\Debug\net9.0-windows\EnergyMoodJournal.genruntimeconfig.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-09-EnergyMoodJournal\obj\Debug\net9.0-windows\ref\EnergyMoodJournal.dll

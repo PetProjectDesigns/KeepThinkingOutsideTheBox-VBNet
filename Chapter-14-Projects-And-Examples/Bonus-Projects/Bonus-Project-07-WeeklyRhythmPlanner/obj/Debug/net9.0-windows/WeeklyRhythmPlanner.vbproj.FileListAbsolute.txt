@@ -1,0 +1,14 @@
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-07-WeeklyRhythmPlanner\bin\Debug\net9.0-windows\WeeklyRhythmPlanner.exe
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-07-WeeklyRhythmPlanner\bin\Debug\net9.0-windows\WeeklyRhythmPlanner.deps.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-07-WeeklyRhythmPlanner\bin\Debug\net9.0-windows\WeeklyRhythmPlanner.runtimeconfig.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-07-WeeklyRhythmPlanner\bin\Debug\net9.0-windows\WeeklyRhythmPlanner.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-07-WeeklyRhythmPlanner\bin\Debug\net9.0-windows\WeeklyRhythmPlanner.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-07-WeeklyRhythmPlanner\obj\Debug\net9.0-windows\WeeklyRhythmPlanner.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-07-WeeklyRhythmPlanner\obj\Debug\net9.0-windows\WeeklyRhythmPlanner.AssemblyInfoInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-07-WeeklyRhythmPlanner\obj\Debug\net9.0-windows\WeeklyRhythmPlanner.AssemblyInfo.vb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-07-WeeklyRhythmPlanner\obj\Debug\net9.0-windows\WeeklyRhythmPlanner.vbproj.CoreCompileInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-07-WeeklyRhythmPlanner\obj\Debug\net9.0-windows\WeeklyRhythmPlanner.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-07-WeeklyRhythmPlanner\obj\Debug\net9.0-windows\refint\WeeklyRhythmPlanner.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-07-WeeklyRhythmPlanner\obj\Debug\net9.0-windows\WeeklyRhythmPlanner.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-07-WeeklyRhythmPlanner\obj\Debug\net9.0-windows\WeeklyRhythmPlanner.genruntimeconfig.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-07-WeeklyRhythmPlanner\obj\Debug\net9.0-windows\ref\WeeklyRhythmPlanner.dll
