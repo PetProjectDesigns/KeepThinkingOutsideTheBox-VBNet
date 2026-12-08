@@ -1,0 +1,16 @@
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-04-WordCountFocusPad\bin\Debug\net9.0-windows\WordCountFocusPad.exe
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-04-WordCountFocusPad\bin\Debug\net9.0-windows\WordCountFocusPad.deps.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-04-WordCountFocusPad\bin\Debug\net9.0-windows\WordCountFocusPad.runtimeconfig.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-04-WordCountFocusPad\bin\Debug\net9.0-windows\WordCountFocusPad.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-04-WordCountFocusPad\bin\Debug\net9.0-windows\WordCountFocusPad.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-04-WordCountFocusPad\obj\Debug\net9.0-windows\WordCountFocusPad.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-04-WordCountFocusPad\obj\Debug\net9.0-windows\WordCountFocusPad.AssemblyInfoInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-04-WordCountFocusPad\obj\Debug\net9.0-windows\WordCountFocusPad.AssemblyInfo.vb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-04-WordCountFocusPad\obj\Debug\net9.0-windows\WordCountFocusPad.vbproj.CoreCompileInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-04-WordCountFocusPad\obj\Debug\net9.0-windows\WordCountFocusPad.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-04-WordCountFocusPad\obj\Debug\net9.0-windows\refint\WordCountFocusPad.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-04-WordCountFocusPad\obj\Debug\net9.0-windows\WordCountFocusPad.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-04-WordCountFocusPad\obj\Debug\net9.0-windows\WordCountFocusPad.genruntimeconfig.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-04-WordCountFocusPad\obj\Debug\net9.0-windows\ref\WordCountFocusPad.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-04-WordCountFocusPad\bin\Debug\net9.0-windows\WordCountFocusPad.runtimeconfig.dev.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-04-WordCountFocusPad\obj\Debug\net9.0-windows\WordCoun.B0DF3FA6.Up2Date

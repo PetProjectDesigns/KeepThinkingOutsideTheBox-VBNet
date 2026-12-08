@@ -1,0 +1,16 @@
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-02-BrainDumpBoard\bin\Debug\net9.0-windows\BrainDumpBoard.exe
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-02-BrainDumpBoard\bin\Debug\net9.0-windows\BrainDumpBoard.deps.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-02-BrainDumpBoard\bin\Debug\net9.0-windows\BrainDumpBoard.runtimeconfig.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-02-BrainDumpBoard\bin\Debug\net9.0-windows\BrainDumpBoard.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-02-BrainDumpBoard\bin\Debug\net9.0-windows\BrainDumpBoard.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-02-BrainDumpBoard\obj\Debug\net9.0-windows\BrainDumpBoard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-02-BrainDumpBoard\obj\Debug\net9.0-windows\BrainDumpBoard.AssemblyInfoInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-02-BrainDumpBoard\obj\Debug\net9.0-windows\BrainDumpBoard.AssemblyInfo.vb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-02-BrainDumpBoard\obj\Debug\net9.0-windows\BrainDumpBoard.vbproj.CoreCompileInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-02-BrainDumpBoard\obj\Debug\net9.0-windows\BrainDumpBoard.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-02-BrainDumpBoard\obj\Debug\net9.0-windows\refint\BrainDumpBoard.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-02-BrainDumpBoard\obj\Debug\net9.0-windows\BrainDumpBoard.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-02-BrainDumpBoard\obj\Debug\net9.0-windows\BrainDumpBoard.genruntimeconfig.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-02-BrainDumpBoard\obj\Debug\net9.0-windows\ref\BrainDumpBoard.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-02-BrainDumpBoard\bin\Debug\net9.0-windows\BrainDumpBoard.runtimeconfig.dev.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-02-BrainDumpBoard\obj\Debug\net9.0-windows\BrainDum.91F91416.Up2Date

@@ -1,0 +1,16 @@
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-03-BodyDoubleChecklist\bin\Debug\net9.0-windows\BodyDoubleChecklist.exe
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-03-BodyDoubleChecklist\bin\Debug\net9.0-windows\BodyDoubleChecklist.deps.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-03-BodyDoubleChecklist\bin\Debug\net9.0-windows\BodyDoubleChecklist.runtimeconfig.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-03-BodyDoubleChecklist\bin\Debug\net9.0-windows\BodyDoubleChecklist.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-03-BodyDoubleChecklist\bin\Debug\net9.0-windows\BodyDoubleChecklist.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-03-BodyDoubleChecklist\obj\Debug\net9.0-windows\BodyDoubleChecklist.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-03-BodyDoubleChecklist\obj\Debug\net9.0-windows\BodyDoubleChecklist.AssemblyInfoInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-03-BodyDoubleChecklist\obj\Debug\net9.0-windows\BodyDoubleChecklist.AssemblyInfo.vb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-03-BodyDoubleChecklist\obj\Debug\net9.0-windows\BodyDoubleChecklist.vbproj.CoreCompileInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-03-BodyDoubleChecklist\obj\Debug\net9.0-windows\BodyDoubleChecklist.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-03-BodyDoubleChecklist\obj\Debug\net9.0-windows\refint\BodyDoubleChecklist.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-03-BodyDoubleChecklist\obj\Debug\net9.0-windows\BodyDoubleChecklist.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-03-BodyDoubleChecklist\obj\Debug\net9.0-windows\BodyDoubleChecklist.genruntimeconfig.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-03-BodyDoubleChecklist\obj\Debug\net9.0-windows\ref\BodyDoubleChecklist.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-03-BodyDoubleChecklist\bin\Debug\net9.0-windows\BodyDoubleChecklist.runtimeconfig.dev.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-03-BodyDoubleChecklist\obj\Debug\net9.0-windows\BodyDoub.BA863452.Up2Date
