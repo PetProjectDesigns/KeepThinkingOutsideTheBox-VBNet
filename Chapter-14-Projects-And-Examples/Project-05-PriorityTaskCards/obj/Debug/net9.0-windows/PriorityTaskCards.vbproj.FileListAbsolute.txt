@@ -1,0 +1,16 @@
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-05-PriorityTaskCards\bin\Debug\net9.0-windows\PriorityTaskCards.exe
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-05-PriorityTaskCards\bin\Debug\net9.0-windows\PriorityTaskCards.deps.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-05-PriorityTaskCards\bin\Debug\net9.0-windows\PriorityTaskCards.runtimeconfig.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-05-PriorityTaskCards\bin\Debug\net9.0-windows\PriorityTaskCards.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-05-PriorityTaskCards\bin\Debug\net9.0-windows\PriorityTaskCards.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-05-PriorityTaskCards\obj\Debug\net9.0-windows\PriorityTaskCards.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-05-PriorityTaskCards\obj\Debug\net9.0-windows\PriorityTaskCards.AssemblyInfoInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-05-PriorityTaskCards\obj\Debug\net9.0-windows\PriorityTaskCards.AssemblyInfo.vb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-05-PriorityTaskCards\obj\Debug\net9.0-windows\PriorityTaskCards.vbproj.CoreCompileInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-05-PriorityTaskCards\obj\Debug\net9.0-windows\PriorityTaskCards.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-05-PriorityTaskCards\obj\Debug\net9.0-windows\refint\PriorityTaskCards.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-05-PriorityTaskCards\obj\Debug\net9.0-windows\PriorityTaskCards.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-05-PriorityTaskCards\obj\Debug\net9.0-windows\PriorityTaskCards.genruntimeconfig.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-05-PriorityTaskCards\obj\Debug\net9.0-windows\ref\PriorityTaskCards.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-05-PriorityTaskCards\bin\Debug\net9.0-windows\PriorityTaskCards.runtimeconfig.dev.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-05-PriorityTaskCards\obj\Debug\net9.0-windows\Priority.0F4B7119.Up2Date

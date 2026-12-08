@@ -1,0 +1,16 @@
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-06-ImpulseSpendingLog\bin\Debug\net9.0-windows\ImpulseSpendingLog.exe
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-06-ImpulseSpendingLog\bin\Debug\net9.0-windows\ImpulseSpendingLog.deps.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-06-ImpulseSpendingLog\bin\Debug\net9.0-windows\ImpulseSpendingLog.runtimeconfig.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-06-ImpulseSpendingLog\bin\Debug\net9.0-windows\ImpulseSpendingLog.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-06-ImpulseSpendingLog\bin\Debug\net9.0-windows\ImpulseSpendingLog.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-06-ImpulseSpendingLog\obj\Debug\net9.0-windows\ImpulseSpendingLog.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-06-ImpulseSpendingLog\obj\Debug\net9.0-windows\ImpulseSpendingLog.AssemblyInfoInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-06-ImpulseSpendingLog\obj\Debug\net9.0-windows\ImpulseSpendingLog.AssemblyInfo.vb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-06-ImpulseSpendingLog\obj\Debug\net9.0-windows\ImpulseSpendingLog.vbproj.CoreCompileInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-06-ImpulseSpendingLog\obj\Debug\net9.0-windows\ImpulseSpendingLog.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-06-ImpulseSpendingLog\obj\Debug\net9.0-windows\refint\ImpulseSpendingLog.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-06-ImpulseSpendingLog\obj\Debug\net9.0-windows\ImpulseSpendingLog.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-06-ImpulseSpendingLog\obj\Debug\net9.0-windows\ImpulseSpendingLog.genruntimeconfig.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-06-ImpulseSpendingLog\obj\Debug\net9.0-windows\ref\ImpulseSpendingLog.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-06-ImpulseSpendingLog\bin\Debug\net9.0-windows\ImpulseSpendingLog.runtimeconfig.dev.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-06-ImpulseSpendingLog\obj\Debug\net9.0-windows\ImpulseS.AB27ABB6.Up2Date

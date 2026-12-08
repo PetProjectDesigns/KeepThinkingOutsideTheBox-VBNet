@@ -1,0 +1,16 @@
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-07-SnippetIdeaVault\bin\Debug\net9.0-windows\SnippetIdeaVault.exe
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-07-SnippetIdeaVault\bin\Debug\net9.0-windows\SnippetIdeaVault.deps.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-07-SnippetIdeaVault\bin\Debug\net9.0-windows\SnippetIdeaVault.runtimeconfig.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-07-SnippetIdeaVault\bin\Debug\net9.0-windows\SnippetIdeaVault.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-07-SnippetIdeaVault\bin\Debug\net9.0-windows\SnippetIdeaVault.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-07-SnippetIdeaVault\obj\Debug\net9.0-windows\SnippetIdeaVault.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-07-SnippetIdeaVault\obj\Debug\net9.0-windows\SnippetIdeaVault.AssemblyInfoInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-07-SnippetIdeaVault\obj\Debug\net9.0-windows\SnippetIdeaVault.AssemblyInfo.vb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-07-SnippetIdeaVault\obj\Debug\net9.0-windows\SnippetIdeaVault.vbproj.CoreCompileInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-07-SnippetIdeaVault\obj\Debug\net9.0-windows\SnippetIdeaVault.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-07-SnippetIdeaVault\obj\Debug\net9.0-windows\refint\SnippetIdeaVault.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-07-SnippetIdeaVault\obj\Debug\net9.0-windows\SnippetIdeaVault.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-07-SnippetIdeaVault\obj\Debug\net9.0-windows\SnippetIdeaVault.genruntimeconfig.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-07-SnippetIdeaVault\obj\Debug\net9.0-windows\ref\SnippetIdeaVault.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-07-SnippetIdeaVault\bin\Debug\net9.0-windows\SnippetIdeaVault.runtimeconfig.dev.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Source\Project-07-SnippetIdeaVault\obj\Debug\net9.0-windows\SnippetI.0A9A2450.Up2Date
