@@ -1,0 +1,14 @@
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-05-MoveYourBodyTrayNudge\bin\Debug\net9.0-windows\MoveYourBodyTrayNudge.exe
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-05-MoveYourBodyTrayNudge\bin\Debug\net9.0-windows\MoveYourBodyTrayNudge.deps.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-05-MoveYourBodyTrayNudge\bin\Debug\net9.0-windows\MoveYourBodyTrayNudge.runtimeconfig.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-05-MoveYourBodyTrayNudge\bin\Debug\net9.0-windows\MoveYourBodyTrayNudge.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-05-MoveYourBodyTrayNudge\bin\Debug\net9.0-windows\MoveYourBodyTrayNudge.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-05-MoveYourBodyTrayNudge\obj\Debug\net9.0-windows\MoveYourBodyTrayNudge.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-05-MoveYourBodyTrayNudge\obj\Debug\net9.0-windows\MoveYourBodyTrayNudge.AssemblyInfoInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-05-MoveYourBodyTrayNudge\obj\Debug\net9.0-windows\MoveYourBodyTrayNudge.AssemblyInfo.vb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-05-MoveYourBodyTrayNudge\obj\Debug\net9.0-windows\MoveYourBodyTrayNudge.vbproj.CoreCompileInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-05-MoveYourBodyTrayNudge\obj\Debug\net9.0-windows\MoveYourBodyTrayNudge.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-05-MoveYourBodyTrayNudge\obj\Debug\net9.0-windows\refint\MoveYourBodyTrayNudge.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-05-MoveYourBodyTrayNudge\obj\Debug\net9.0-windows\MoveYourBodyTrayNudge.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-05-MoveYourBodyTrayNudge\obj\Debug\net9.0-windows\MoveYourBodyTrayNudge.genruntimeconfig.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-05-MoveYourBodyTrayNudge\obj\Debug\net9.0-windows\ref\MoveYourBodyTrayNudge.dll

@@ -1,0 +1,14 @@
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-04-ReadingRulerOverlay\bin\Debug\net9.0-windows\ReadingRulerOverlay.exe
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-04-ReadingRulerOverlay\bin\Debug\net9.0-windows\ReadingRulerOverlay.deps.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-04-ReadingRulerOverlay\bin\Debug\net9.0-windows\ReadingRulerOverlay.runtimeconfig.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-04-ReadingRulerOverlay\bin\Debug\net9.0-windows\ReadingRulerOverlay.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-04-ReadingRulerOverlay\bin\Debug\net9.0-windows\ReadingRulerOverlay.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-04-ReadingRulerOverlay\obj\Debug\net9.0-windows\ReadingRulerOverlay.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-04-ReadingRulerOverlay\obj\Debug\net9.0-windows\ReadingRulerOverlay.AssemblyInfoInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-04-ReadingRulerOverlay\obj\Debug\net9.0-windows\ReadingRulerOverlay.AssemblyInfo.vb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-04-ReadingRulerOverlay\obj\Debug\net9.0-windows\ReadingRulerOverlay.vbproj.CoreCompileInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-04-ReadingRulerOverlay\obj\Debug\net9.0-windows\ReadingRulerOverlay.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-04-ReadingRulerOverlay\obj\Debug\net9.0-windows\refint\ReadingRulerOverlay.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-04-ReadingRulerOverlay\obj\Debug\net9.0-windows\ReadingRulerOverlay.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-04-ReadingRulerOverlay\obj\Debug\net9.0-windows\ReadingRulerOverlay.genruntimeconfig.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-04-ReadingRulerOverlay\obj\Debug\net9.0-windows\ref\ReadingRulerOverlay.dll

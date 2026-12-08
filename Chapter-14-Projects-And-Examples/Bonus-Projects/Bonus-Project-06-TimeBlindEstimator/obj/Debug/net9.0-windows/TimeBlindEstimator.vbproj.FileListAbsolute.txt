@@ -1,0 +1,14 @@
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-06-TimeBlindEstimator\bin\Debug\net9.0-windows\TimeBlindEstimator.exe
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-06-TimeBlindEstimator\bin\Debug\net9.0-windows\TimeBlindEstimator.deps.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-06-TimeBlindEstimator\bin\Debug\net9.0-windows\TimeBlindEstimator.runtimeconfig.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-06-TimeBlindEstimator\bin\Debug\net9.0-windows\TimeBlindEstimator.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-06-TimeBlindEstimator\bin\Debug\net9.0-windows\TimeBlindEstimator.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-06-TimeBlindEstimator\obj\Debug\net9.0-windows\TimeBlindEstimator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-06-TimeBlindEstimator\obj\Debug\net9.0-windows\TimeBlindEstimator.AssemblyInfoInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-06-TimeBlindEstimator\obj\Debug\net9.0-windows\TimeBlindEstimator.AssemblyInfo.vb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-06-TimeBlindEstimator\obj\Debug\net9.0-windows\TimeBlindEstimator.vbproj.CoreCompileInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-06-TimeBlindEstimator\obj\Debug\net9.0-windows\TimeBlindEstimator.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-06-TimeBlindEstimator\obj\Debug\net9.0-windows\refint\TimeBlindEstimator.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-06-TimeBlindEstimator\obj\Debug\net9.0-windows\TimeBlindEstimator.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-06-TimeBlindEstimator\obj\Debug\net9.0-windows\TimeBlindEstimator.genruntimeconfig.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-06-TimeBlindEstimator\obj\Debug\net9.0-windows\ref\TimeBlindEstimator.dll
