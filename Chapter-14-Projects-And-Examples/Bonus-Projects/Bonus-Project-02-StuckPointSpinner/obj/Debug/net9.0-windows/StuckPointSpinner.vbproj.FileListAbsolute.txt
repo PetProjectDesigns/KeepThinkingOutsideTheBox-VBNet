@@ -1,0 +1,14 @@
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-02-StuckPointSpinner\bin\Debug\net9.0-windows\StuckPointSpinner.exe
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-02-StuckPointSpinner\bin\Debug\net9.0-windows\StuckPointSpinner.deps.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-02-StuckPointSpinner\bin\Debug\net9.0-windows\StuckPointSpinner.runtimeconfig.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-02-StuckPointSpinner\bin\Debug\net9.0-windows\StuckPointSpinner.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-02-StuckPointSpinner\bin\Debug\net9.0-windows\StuckPointSpinner.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-02-StuckPointSpinner\obj\Debug\net9.0-windows\StuckPointSpinner.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-02-StuckPointSpinner\obj\Debug\net9.0-windows\StuckPointSpinner.AssemblyInfoInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-02-StuckPointSpinner\obj\Debug\net9.0-windows\StuckPointSpinner.AssemblyInfo.vb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-02-StuckPointSpinner\obj\Debug\net9.0-windows\StuckPointSpinner.vbproj.CoreCompileInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-02-StuckPointSpinner\obj\Debug\net9.0-windows\StuckPointSpinner.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-02-StuckPointSpinner\obj\Debug\net9.0-windows\refint\StuckPointSpinner.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-02-StuckPointSpinner\obj\Debug\net9.0-windows\StuckPointSpinner.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-02-StuckPointSpinner\obj\Debug\net9.0-windows\StuckPointSpinner.genruntimeconfig.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-02-StuckPointSpinner\obj\Debug\net9.0-windows\ref\StuckPointSpinner.dll

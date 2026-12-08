@@ -1,0 +1,14 @@
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-01-TodaysOneThing\bin\Debug\net9.0-windows\TodaysOneThing.exe
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-01-TodaysOneThing\bin\Debug\net9.0-windows\TodaysOneThing.deps.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-01-TodaysOneThing\bin\Debug\net9.0-windows\TodaysOneThing.runtimeconfig.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-01-TodaysOneThing\bin\Debug\net9.0-windows\TodaysOneThing.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-01-TodaysOneThing\bin\Debug\net9.0-windows\TodaysOneThing.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-01-TodaysOneThing\obj\Debug\net9.0-windows\TodaysOneThing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-01-TodaysOneThing\obj\Debug\net9.0-windows\TodaysOneThing.AssemblyInfoInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-01-TodaysOneThing\obj\Debug\net9.0-windows\TodaysOneThing.AssemblyInfo.vb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-01-TodaysOneThing\obj\Debug\net9.0-windows\TodaysOneThing.vbproj.CoreCompileInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-01-TodaysOneThing\obj\Debug\net9.0-windows\TodaysOneThing.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-01-TodaysOneThing\obj\Debug\net9.0-windows\refint\TodaysOneThing.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-01-TodaysOneThing\obj\Debug\net9.0-windows\TodaysOneThing.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-01-TodaysOneThing\obj\Debug\net9.0-windows\TodaysOneThing.genruntimeconfig.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-01-TodaysOneThing\obj\Debug\net9.0-windows\ref\TodaysOneThing.dll

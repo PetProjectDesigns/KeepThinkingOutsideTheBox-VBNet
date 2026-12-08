@@ -1,0 +1,14 @@
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-03-HabitStreakGrid\bin\Debug\net9.0-windows\HabitStreakGrid.exe
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-03-HabitStreakGrid\bin\Debug\net9.0-windows\HabitStreakGrid.deps.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-03-HabitStreakGrid\bin\Debug\net9.0-windows\HabitStreakGrid.runtimeconfig.json
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-03-HabitStreakGrid\bin\Debug\net9.0-windows\HabitStreakGrid.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-03-HabitStreakGrid\bin\Debug\net9.0-windows\HabitStreakGrid.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-03-HabitStreakGrid\obj\Debug\net9.0-windows\HabitStreakGrid.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-03-HabitStreakGrid\obj\Debug\net9.0-windows\HabitStreakGrid.AssemblyInfoInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-03-HabitStreakGrid\obj\Debug\net9.0-windows\HabitStreakGrid.AssemblyInfo.vb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-03-HabitStreakGrid\obj\Debug\net9.0-windows\HabitStreakGrid.vbproj.CoreCompileInputs.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-03-HabitStreakGrid\obj\Debug\net9.0-windows\HabitStreakGrid.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-03-HabitStreakGrid\obj\Debug\net9.0-windows\refint\HabitStreakGrid.dll
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-03-HabitStreakGrid\obj\Debug\net9.0-windows\HabitStreakGrid.pdb
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-03-HabitStreakGrid\obj\Debug\net9.0-windows\HabitStreakGrid.genruntimeconfig.cache
+C:\Projects\ebooks\Coding-VB.net\VBNet-Projects\Bonus-Projects\Source\Bonus-Project-03-HabitStreakGrid\obj\Debug\net9.0-windows\ref\HabitStreakGrid.dll
